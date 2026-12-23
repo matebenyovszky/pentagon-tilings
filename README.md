@@ -2,6 +2,15 @@
 
 [Máté Benyovszky](https://orcid.org/0009-0001-5301-6140) · Research preprints and verification material
 
+## Sharp clearance for two layers of convex polygons with partial side contacts
+
+[Zenodo preprint · DOI 10.5281/zenodo.25581754](https://doi.org/10.5281/zenodo.25581754) · [Read the paper](clearance/Clearance.pdf) · [Proof package](clearance/Clearance-proof-1.0.0.zip)
+
+How far does a second layer push back the boundary? Under the stated side, angle and contact constraints, two layers guarantee strictly more than twice the one-layer clearance in an explicit parameter range. A patch of 25 parallelograms realizes the sharp value. This does not give a universal upper bound for Heesch numbers. The supplement includes six Lean 4.33.1 modules and exact rational checks.
+
+**Suggested citation**  
+Benyovszky, M. (2026). *Sharp clearance for two layers of convex polygons with partial side contacts* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25581754
+
 ## Heesch numbers along a family of convex pentagons
 
 [Zenodo preprint · DOI 10.5281/zenodo.25565038](https://doi.org/10.5281/zenodo.25565038) · [Read the paper](Pentagon-family.pdf) · [Proof package](Pentagon-family-proof.zip) · [Checksums](SHA256SUMS)
