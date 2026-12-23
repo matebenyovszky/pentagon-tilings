@@ -4,7 +4,12 @@
 
 ## Heesch numbers along a family of convex pentagons
 
-[Read the paper](Pentagon-family.pdf) · [Proof package](Pentagon-family-proof.zip) · [Checksums](SHA256SUMS)
+[Zenodo preprint · DOI 10.5281/zenodo.25565038](https://doi.org/10.5281/zenodo.25565038) · [Read the paper](Pentagon-family.pdf) · [Proof package](Pentagon-family-proof.zip) · [Checksums](SHA256SUMS)
+
+**Suggested citation**  
+Benyovszky, M. (2026). *Heesch numbers along a family of convex pentagons* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25565038
+
+[GitHub release](https://github.com/matebenyovszky/pentagon-tilings/releases/tag/heesch-v1.0.0) · [Left to Solve note](https://wiki.lefttosolve.com/knowledge/5d6fea557427cad122a8)
 
 How many complete layers can congruent copies form around a central pentagon? The answer changes as the sides vary, even with all five angles fixed. We classify a one-parameter family with vertices
 
