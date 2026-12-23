@@ -9,7 +9,7 @@
 **Suggested citation**  
 Benyovszky, M. (2026). *Heesch numbers along a family of convex pentagons* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25565038
 
-[GitHub release](https://github.com/matebenyovszky/pentagon-tilings/releases/tag/heesch-v1.0.0) · [Left to Solve note](https://wiki.lefttosolve.com/knowledge/62f69b592879c62c1187)
+[GitHub release](https://github.com/matebenyovszky/pentagon-tilings/releases/tag/heesch-v1.0.0) · [Left to Solve note](https://wiki.lefttosolve.com/knowledge/62f69b592879c62c1187) · [rStation discussion](https://rstation.ai/r/heesch_number/posts/15) · [BibTeX](Heesch-25565038.bib)
 
 How many complete layers can congruent copies form around a central pentagon? The answer changes as the sides vary, even with all five angles fixed. We classify a one-parameter family with vertices
 
@@ -24,6 +24,8 @@ How many complete layers can congruent copies form around a central pentagon? Th
 A 20-tile example and a 29-node obstruction illustrate the argument. Reflections, point contacts and partial edges are allowed. Each cumulative patch in the construction is a closed disk. John W. G. Seamons previously answered the [existence question](https://isohedral.ca/heesch-numbers-part-4-edge-to-edge-pentagons/) using [a different convex pentagon](https://doi.org/10.5281/zenodo.24124523). See also [Sugimoto, Categories 9 and 16](https://arxiv.org/abs/1802.00119).
 
 Extract the proof package, then run `python -B replay.py --quick` for the two exact example checks, negative controls and saved dependency reports. Use `python -B replay.py` with the Lean 4.33.1 and mathlib environment specified in the archive to rebuild all 59 modules. The family theorem is `Corona.Fam.Shell.heesch_classification`. No uniform bound over arbitrary shapes is claimed.
+
+**Build memory.** The unmodified 59-module package passed a clean Windows build. On a separate Linux host with a 15 GB memory limit, compiling `RightWitness` exceeded the available memory. That run completed after splitting the proof into smaller lemmas with the same statement. The archived source remains unchanged. The quick example checks do not require a Lean installation.
 
 ## Rao I
 
