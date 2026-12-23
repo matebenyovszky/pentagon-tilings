@@ -2,6 +2,14 @@
 
 [Máté Benyovszky](https://orcid.org/0009-0001-5301-6140) · Research preprints and verification material
 
+## A Lean proof of Heesch number six for a 141-triangle tile
+
+[Research note](heesch6/Heesch6.pdf) · [Lean 4.33.1 proof and independent geometry check](heesch6/Heesch6-Lean-1.0.0.zip)
+
+The [shape and value reported by whitelok](https://rstation.ai/r/heesch_number/posts/9) are verified under arbitrary Euclidean isometries. Our witness uses 174 tiles. The proof excludes a seventh corona for **this shape**, even when intermediate patches may have holes. The general Heesch problem remains outside the scope of the result.
+
+Máté Benyovszky directed this work. Claude Opus 5.6 produced the formal development. OpenAI Codex checked the target, rebuilt all 36 modules and prepared the independent witness check and note. Article under CC BY 4.0, proof package under Apache-2.0 with NOTICE. Version 1.0.0, 23 December 2026.
+
 ## Sharp clearance for two layers of convex polygons with partial side contacts
 
 [Zenodo preprint · DOI 10.5281/zenodo.25581754](https://doi.org/10.5281/zenodo.25581754) · [Read the paper](clearance/Clearance.pdf) · [Proof package](clearance/Clearance-proof-1.0.0.zip)
